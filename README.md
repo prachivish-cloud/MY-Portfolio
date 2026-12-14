@@ -13,16 +13,14 @@ I am building practical skills in programming, web development, databases, and A
 
 ## Featured Projects
 
-### Pathwise — AI-Powered Student Analytics
-A student analytics concept focused on helping understand academic progress through information such as attendance and CGPA. The project uses a Supabase-backed data model with student records.
+### [Pathwise — Student Analytics Platform](projects/pathwise/)
+A front-end prototype for exploring student attendance, marks, academic progress, feedback, and faculty/student dashboards. Built with HTML, CSS, and JavaScript. Uses fictional sample data; live database integration is not included in this uploaded prototype.
 
 ### Internship Verifier
-A project concept for helping students review internship offers and company information. Its planned community-reporting feature lets users share experiences so others can make more informed decisions. Reports should be treated as user-submitted information, not proof of wrongdoing.
+A project in progress to help students review internship offers and company information. The planned community-reporting feature is intended to help users share experiences; reports should be treated as user-submitted information, not proof of wrongdoing. Source code will be added after the current project files are available.
 
 ### Programming Practice
 Small Python and C exercises built while learning programming fundamentals, problem-solving, and logic.
-
-> Project descriptions are summaries. Source code and live demos will be added as each project is prepared for public release.
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/prachi-vishwakarma/
