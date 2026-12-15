@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Internship Verifier</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+<div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="shield" d="M16 2l11 4v9c0 7-4.5 12.5-11 15C9.5 27.500 5 22 5 15V6z" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round"/><path class="tick" d="M11 16l4 4 7-8" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg>Internship Verifier</div>
+<nav id="nav">
+<a href="#check">Check an offer</a><a href="#company">Verify company</a><a href="#report">Report a scam</a><a href="#learn">Awareness hub</a><a href="#campus">Campus</a>
+</nav></div></header>
+<main>
+
+<section id="check" class="view">
+<h1>Got an internship offer? Check it before you act.</h1>
+<p class="lead">Paste the message you received. You get a risk score and the exact lines that look suspicious, in under a minute. Nothing leaves your device.</p>
+<div class="two">
+<div class="card">
+<label for="otext">Offer message or email text</label>
+<textarea id="otext" placeholder="Paste the offer here…"></textarea>
+<label for="oco">Company name (optional)</label><input id="oco" autocomplete="off">
+<label for="omail">Sender email or phone (optional)</label><input id="omail" autocomplete="off" placeholder="hr@company.com">
+<div class="row"><button id="go">Check this offer</button><button class="ghost" id="demo">Try a sample scam</button></div>
+</div>
+<div class="card" id="res" aria-live="polite"><h3>Your result appears here</h3><p class="small">We look for upfront fees, free email addresses, urgency, no interview, WhatsApp-only contact, requests for ID or bank details, and companies already reported by other students.</p></div>
+</div>
+</section>
+
+<section id="company" class="view">
+<h2>Verify a company</h2>
+<p class="lead">Enter the company’s website or the domain from the sender’s email. We run instant checks, then give you one-click links to confirm the rest.</p>
+<div class="two">
+<div class="card">
+<label for="cname">Company name</label><input id="cname" autocomplete="off">
+<label for="cweb">Website or email domain</label><input id="cweb" autocomplete="off" placeholder="example.com or hr@example.com">
+<div class="row"><button id="cgo">Verify company</button></div>
+<div class="note">Domain age and registration records need a live lookup, which this page cannot do by itself. The links in the results open the official sources so you can confirm them in a minute.</div>
+</div>
+<div class="card" id="cres" aria-live="polite"><h3>Results appear here</h3></div>
+</div>
+</section>
+
+<section id="report" class="view">
+<h2>Report a fake offer</h2>
+<p class="lead">Reports are anonymous. Do not enter your name. Every report helps the next student spot the same scammer.</p>
+<div class="two">
+<div class="card">
+<label for="rco">Company name used</label><input id="rco" autocomplete="off">
+<label for="rid">Email, phone or website used</label><input id="rid" autocomplete="off">
+<label for="rty">What happened</label>
+<select id="rty"><option>Asked for a registration or training fee</option><option>No interview, instant selection</option><option>WhatsApp or Telegram only</option><option>Asked for Aadhaar, PAN or bank details</option><option>Harassment or inappropriate messages</option><option>Other</option></select>
+<label for="rde">Details (no personal information)</label><textarea id="rde" style="min-height:90px"></textarea>
+<div class="row"><button id="rgo">Submit anonymous report</button></div>
+<p class="small" id="rmsg"></p>
+</div>
+<div class="card"><h3>Flagged companies and contacts</h3><div id="rlist"></div>
+<p class="small">Reports live in a shared database and show for everyone. No name is stored with a report.</p></div>
+</div>
+</section>
+
+<section id="learn" class="view">
+<h2>Awareness hub</h2>
+<p class="lead">Real offers do not ask you to pay. Learn the patterns, then see what the messages actually look like.</p>
+<div class="grid" id="flags"></div>
+<h3 style="margin-top:1.5rem">Scam messages that look like this</h3>
+<p class="small">These examples are written to show common patterns. They are not quotes from a specific company.</p>
+<div class="grid" id="examples"></div>
+<div class="card" style="margin-top:1.5rem">
+<h3>Already paid or shared documents?</h3>
+<ol>
+<li>Stop all contact. Do not send more money, even for a “refund”.</li>
+<li>Save screenshots, payment receipts, numbers and emails.</li>
+<li>Call your bank or UPI app right away and ask them to flag the transaction.</li>
+<li>In India, call the cyber crime helpline <b>1930</b> or file a complaint at <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a>.</li>
+<li>If you shared Aadhaar, PAN or bank details, tell your bank and watch for misuse.</li>
+<li>Tell your placement cell and submit a report here so others are warned.</li>
+</ol></div>
+<div class="card" style="margin-top:1rem">
+<h3>If someone is harassing you</h3>
+<ul><li>Do not meet in person or join video calls with an unverified recruiter.</li>
+<li>Screenshot everything before blocking the number.</li>
+<li>Tell a friend, family member or faculty you trust. You did nothing wrong.</li>
+<li>Report to the cyber crime portal above. For immediate danger, call 112.</li></ul></div>
+</section>
+
+<section id="campus" class="view">
+<h2>Campus portal</h2>
+<p class="lead">The placement cell publishes verified companies and sends scam alerts. Students see both here.</p>
+<div class="grid">
+<div class="card"><h3>Scam alerts</h3><div id="alerts"></div>
+<label class="pc" for="atxt">Placement cell: post an alert</label><input id="atxt" placeholder="e.g. Fake offers from ‘XYZ Careers’ on WhatsApp">
+<div class="row pc"><button id="ago" class="ghost">Publish alert</button></div></div>
+<div class="card"><h3>Verified companies</h3><div id="vlist"></div>
+<label class="pc" for="vtxt">Placement cell: add a verified company</label><input id="vtxt" placeholder="Company name and domain">
+<div class="row pc"><button id="vgo" class="ghost">Add to list</button></div></div>
+</div>
+<div class="note">Only the placement cell (logged in) can publish alerts and verified companies. Everyone else sees them live.</div><p class="small" id="cmsg"></p>
+</section>
+</main>
+<footer><div id="dbstat" style="margin-bottom:.4rem"></div>Internship Verifier gives guidance, not a guarantee. A low score does not prove an offer is real. Never pay to get an internship.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
